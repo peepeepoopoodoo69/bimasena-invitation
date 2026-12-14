@@ -513,6 +513,10 @@ body {
     top: 42%;
   }
 
+  .guest-greeting {
+    margin-top: 50%;
+  }
+
   #scrollButton {
     bottom: 20px;
     padding: 12px 24px;
