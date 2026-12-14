@@ -49,6 +49,8 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
+
+  
 }
 
 /* TITLE IMAGE */
@@ -87,14 +89,42 @@ body {
   }
 }
 
-.LandPage h1 {
+/* .LandPage h1 {
   color: #8b5b35;
-  margin-top: 30%;
+  margin-top: 28%;
   font-size: 40px;
+
+  margin-bottom: 5px;
 
   opacity: 0;
   animation: imageAppear 1s ease forwards;
   animation-delay: 1.2s;
+}
+
+.LandPage h2 {
+    font-size: 32px;
+    color: #79b86b;
+    
+
+    opacity: 0;
+    animation: imageAppear 1s ease forwards;
+    animation-delay: 1.2s;
+} */
+
+.guest-greeting {
+    text-align: center;
+    margin: 20px 0;
+    margin-top: 32%;
+}
+
+.guest-greeting h2 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.guest-greeting h1 {
+    font-size: 32px;
+    color: #79b86b;
 }
 
 /* SCROLL BUTTON */
@@ -427,6 +457,7 @@ body {
 
   object-fit: cover;
   object-position: center;
+  object-position: center 30%;
 
   display: block;
 

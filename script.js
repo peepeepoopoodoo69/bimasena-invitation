@@ -63,3 +63,15 @@ const galleryObserver = new IntersectionObserver((entries) => {
 });
 
 galleryObserver.observe(gallery);
+
+const params = new URLSearchParams(window.location.search);
+
+const guestName = params.get("to");
+
+const greeting = document.getElementById("guestName");
+
+if (guestName) {
+    greeting.textContent = guestName;
+} else {
+    greeting.textContent = "Teman Spesial!";
+}
