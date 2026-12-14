@@ -58,7 +58,7 @@ body {
   width: min(75vw, 850px);
   height: auto;
 
-  top: 40%;
+  top: 37%;
   left: 50%;
 
   transform: translate(-50%, -50%) scale(0);
@@ -85,6 +85,16 @@ body {
     transform: translate(-50%, -50%) scale(0.6);
     opacity: 1;
   }
+}
+
+.LandPage h1 {
+  color: #8b5b35;
+  margin-top: 30%;
+  font-size: 40px;
+
+  opacity: 0;
+  animation: imageAppear 1s ease forwards;
+  animation-delay: 1.2s;
 }
 
 /* SCROLL BUTTON */
